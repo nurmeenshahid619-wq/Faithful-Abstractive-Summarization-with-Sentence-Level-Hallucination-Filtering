@@ -1,0 +1,2 @@
+# Faithful-Abstractive-Summarization-with-Sentence-Level-Hallucination-Filtering
+An abstractive summarization pipeline that pairs an LLM summarizer with a sentence-level NLI verifier to detect unsupported claims, then rewrites flagged sentences through a self-correction loop (max 2 retries). Evaluated against a baseline on ROUGE, BERTScore, and an entailment-based Faithfulness Index using CNN/DM and XSum.
